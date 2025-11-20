@@ -1,0 +1,6 @@
+groq
+pyaudio
+keyboard
+pyautogui
+pyperclip
+python-dotenv
